@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio personal de [Tu Nombre]. Información personal, académica, laboral y gustos artísticos.">
+    <meta name="keywords" content="portafolio, personal, académico, laboral, artistas, música">
+    <title>Mi Portafolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Barra decorativa superior -->
+    <div class="barra-superior"></div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="hero">
+            <h1>Mi Portafolio</h1>
+            <nav>
+                <ul>
+                    <li><a href="#sobre-mi">Sobre mí</a></li>
+                    <li><a href="#formacion">Formación</a></li>
+                    <li><a href="#artistas">Mis Artistas Favoritos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!--SECCIÓN SOBRE MÍ-->
+    <section id="sobre-mi">
+        <h2>Sobre Mí</h2>
+        <img src="../imagenes/jaaay.jpeg" alt="Mi foto personal"> 
+        <p>
+            Hola, mi nombre es Judith Andrade Salas, tengo 20 años y nací el 12 de abril de 2005.  
+        Soy estudiante de Desarrollo de Software Multiplataforma y me apasionan las Mariposas.
+		Desde muy pequeña he sentido una gran fascinacion y asombro por las mariposas,me encanta la metamorfosis, 
+		me parece increible ese proceso biologico, me gusta ver como cambian las cosas.
+		La transformacion me encanta, esa sensacion de cambios me gusta, puedo adaptarme facilmente.
+		Suelo ser una persona muy observadora y analista, me gusta ver los comienzos y como van evolucionando, en 
+		todo lo que me es posible observar.</p>
+        <p>
+        Tambien me gusta saber cosas sobre el espacio y el universo. Tengo un pequeño gusto hacia lo paranormal y las energias del tarot, me gusta leer sobre los signos zodiacales,
+		Puede que no sea 100% real, pero me gusta. Así como la fantasia, las hisorias, peliculas, series, o leyendas que
+		hablen sobre fantasmas, brujas, hadas o duendes.</p>
+        <p>
+		Me encanta hacer uñitas, diseñarlas y hacer manicura, me gusta ese pequeño reto de dibujar sobre algo tan reducido
+		como lo son las uñas, ver la satisfaccion en las personas de ver sus manitas bonitas por tener las uñitas arregladas.
+		Mis meses favoritos en el año son Abril por mi cumple, Septiembre porque me gusta sentir el cambio de estacion, octubre
+		por spooky season, amo Halloween, me encanta decorar mi casa y dar caramelos, me encantan los disfraces, el día de muertos
+		me gusta por el delicioso pan que venden, ya sea solito o mejor aun relleno, con un delicioso chocolate calienteeee.</p>
+        <p>
+        Sin duda, navidad es mi favorita, me encanta ir por la calle viendo las casitas decoradas de navidad, desde muy chiquita 
+        podia pasar las horas observando los nacimientos. Ahora me gusta decorar mi casa junto a mi mamá, mis hermanas y papá, 
+		decorar el árbolito sin duda es mi actividad favoritaaaaa 
+        </p>
+    </section>
+
+    <!--SECCIÓN FORMACIÓN ACADÉMICA-->
+    <section id="formacion">
+        <h2>Formación Académica</h2>
+        <p>
+            Como anteriormente pudiste leer soy estudiante de Ingeniería en Desarrollo de Software Multiplataforma, 
+			este es mi segundo año en la carrera.Me gusta esta area de la tecnologia, realmente escogi esta carrera 
+			porque aqui puedo crear desde cero y observar el proceso de transformacion de una pagina en blanco que 
+			termine siendo algo precioso. Estoy en la Universidad Tecnologica de León.
+        </p>
+    </section>
+
+    <!--SECCIÓN ARTISTAS FAVORITOS-->
+    <section id="artistas">
+        <h2>Mis Artistas Favoritos</h2>
+        <p>Si necesito paz y tranquilidad no hay nada mejor que estar en mi habitacion reproduciendo mi playlist favorita
+		con mis artistas favoritos, me gustan demasiados artistas, pero sin duda en mi top 5 se encuentran:</p>
+        <div class="galeria">
+            <!-- AQUI INSERTA IMÁGENES DE TUS ARTISTAS FAVORITOS -->
+            <div><img src="../imagenes/enhypen forever.jpg" alt="Artista 1"><p>Enhypen</p>
+                <p>Me encanta la combinación de sus voces, esa armonia que crean entre la letra,
+                 sus voces y la pista es perfecta, ademas del concepto de cada uno de sus MV es increible.
+				Mis canciones preferidas son: Orange Flower y Moonstruck</p></div>
+
+            <div><img src="../imagenes/dua.jpg" alt="Artista 2"><p>Dua Lipa</p><p>
+                Es una diosaaaa y su voz es preciosa, hace arte con cada cancion que produce, sin duda es una mujer 
+                que me inspira mucho, sus colaboraciones son las mejores 
+			   Algunas de mis canciones favoritas son: Hotter than hell, Don't start now, Be one, Blow your mint y fever
+            </p></div>
+
+            <div><img src="../imagenes/5sos.jpg" alt="Artista 3"><p>5 Seconds Of Summer</p><p>
+                Amo esta banda de pop rock, tienen canciones increibles y la forma en que Luke toca la guitarra es divina,
+                me encanta hacer tarea mientras reproduzco Calm y YoungBlood mis album favoritos de ellos.
+                Sin duda mi top tres de canciones de 5SOS son: Talk Fast, Want You Back, Thin White Lies y More
+            </p></div>
+        </div>
+    </section>
+
+    <!--FORMULARIO DE CONTACTO-->
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <form>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="correo">Correo:</label>
+            <input type="email" id="correo" name="correo" required>
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!--FOOTER-->
+    <footer>
+        <p>© 2025 Mi Portafolio - Desarrollado por Judith Andrade</p>
+    </footer>
+</body>
+</html>
